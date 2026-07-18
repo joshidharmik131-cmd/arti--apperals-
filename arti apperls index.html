@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Arti Apparels</title>
+  <style>
+    body { font-family: Arial; margin:0; background:#f9f9f9; }
+    header { background:#8e24aa; color:white; padding:20px; text-align:center; }
+    nav { background:#ab47bc; padding:10px; text-align:center; }
+    nav button { background:none; border:none; color:white; margin:0 15px; font-weight:bold; cursor:pointer; }
+    nav button:hover { text-decoration:underline; }
+    .tab-content { display:none; padding:20px; animation: fadeIn 0.8s; }
+    .active { display:block; }
+    @keyframes fadeIn { from {opacity:0; transform:translateY(20px);} to {opacity:1; transform:translateY(0);} }
+    .card { background:white; padding:20px; margin:20px auto; border-radius:10px; box-shadow:0 4px 8px rgba(0,0,0,0.2); max-width:600px; }
+    footer { background:#8e24aa; color:white; text-align:center; padding:10px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Arti Apparels</h1>
+    <p>Fashion for Every Occasion</p>
+    <p>Fuvara Circle, Deesa, Palanpur – 385535</p>
+    <p>Contact: +91 9265504621 | joshidharmik131@gmail.com</p>
+  </header>
+
+  <nav>
+    <button onclick="showTab('home')">Home</button>
+    <button onclick="showTab('shopping')">Shopping</button>
+    <button onclick="showTab('offers')">Offers</button>
+    <button onclick="showTab('facilities')">Facilities</button>
+    <button onclick="showTab('membership')">Membership</button>
+    <button onclick="showTab('contact')">Contact</button>
+  </nav>
+
+  <div id="home" class="tab-content card active">
+    <h2>Welcome to Arti Apparels</h2>
+    <p>Open: 8:00 AM – Close: 10:30 PM</p>
+    <p>Payment Modes: Cash, UPI, Card, Offline/Online</p>
+  </div>
+
+  <div id="shopping" class="tab-content card">
+    <h2>Shopping Categories</h2>
+    <ul>
+      <li>👔 Men’s Wear – Shirts, Jeans, T‑shirts</li>
+      <li>👗 Ladies Wear – Sarees, Kurtis, Dresses</li>
+      <li>🧒 Children’s Wear – All sizes</li>
+    </ul>
+    <p>Price range: (update as per product)</p>
+  </div>
+
+  <div id="offers" class="tab-content card">
+    <h2>Current Offers</h2>
+    <p>15% off on Men’s Wear</p>
+    <p>20% off on Ladies Wear</p>
+  </div>
+
+  <div id="facilities" class="tab-content card">
+    <h2>Facilities</h2>
+    <p>✅ Trial Room Available</p>
+    <p>✅ Home Delivery & Courier</p>
+  </div>
+
+  <div id="membership" class="tab-content card">
+    <h2>Membership</h2>
+    <p>Monthly ₹15,000 shopping → Membership card valid for 3 months.</p>
+    <p>Enjoy 10% extra discount!</p>
+  </div>
+
+  <div id="contact" class="tab-content card">
+    <h2>Contact Us</h2>
+    <p>Fuvara Circle, Deesa, Palanpur – 385535</p>
+    <p>Phone: +91 9265504621</p>
+    <p>Email: joshidharmik131@gmail.com</p>
+    <p>Feedback: Share your experience with us!</p>
+  </div>
+
+  <footer>
+    <p>Serving fashion lovers since 2010 | Trusted by thousands in Deesa & Palanpur</p>
+    <p>© 2026 Arti Apparels</p>
+  </footer>
+
+  <script>
+    function showTab(tabId) {
+      let tabs = document.getElementsByClassName("tab-content");
+      for (let i = 0; i < tabs.length; i++) {
+        tabs[i].classList.remove("active");
+      }
+      document.getElementById(tabId).classList.add("active");
+    }
+  </script>
+</body>
+</html>
